@@ -1,0 +1,1664 @@
+{
+  "schema_version": 1,
+  "module": "smartprocess_logistics",
+  "repo": "shahrivar88/smartprocess_logistics",
+  "repo_url": "https://github.com/shahrivar88/smartprocess_logistics",
+  "default_branch": "main",
+  "release_tag": "v0.7.9",
+  "version": "0.7.9",
+  "commit": "247f6ab7cf4dc0e89dba4b6655f4466c3559c9fb",
+  "local_verification": {
+    "status": "passed",
+    "source": "Local",
+    "verified_at": "2026-12-18T02:30:00Z",
+    "clean_source": true,
+    "method": "git tag source manifest, normalized text EOL and byte-exact binaries"
+  },
+  "file_count": 274,
+  "files": {
+    ".claude/agents/db-integrity-reviewer.md": {
+      "sha256": "cc516fff9de68771ac08c49e12fb3985766f596d7790ae8a64f254dd57f1d504",
+      "size": 2994,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/agents/erpnext-domain-reviewer.md": {
+      "sha256": "d3a3f3b5e10d7be28d63b498c7fa31697045a07d404f37b679db99c3623a7f36",
+      "size": 2881,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/agents/frappe-architect.md": {
+      "sha256": "37778c5eac56ad1d397bcac040ab3d2a825f12dcb9f9a0e07d49a6882feace8a",
+      "size": 2682,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/agents/qa-regression-engineer.md": {
+      "sha256": "5c2ee935115de8b2924fb8993725e38c1784d89b99f6d8603fc5df66e1842475",
+      "size": 2663,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/agents/release-deployment-reviewer.md": {
+      "sha256": "ed33ec2270cb1f65b71c6e2a367094741af9c71bc4a103503ab461c2930d156f",
+      "size": 2981,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/agents/security-permissions-reviewer.md": {
+      "sha256": "73f9a00815ca68cc321933b74b7122a6a1820a04477778b29c556731cc0ae9ce",
+      "size": 2904,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/skills/frappe-v16-project/SKILL.md": {
+      "sha256": "fd6da6c72961d3cd9dd4a9f156f6cebfd43ba2f05e2150f4cd39a7a4cf04f080",
+      "size": 3335,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/skills/frappe-v16-project/references/data-integrity.md": {
+      "sha256": "95a6377746b1cdb3efde9202fd6b985539fcb87553e4a9a21fa6fc2a0affb558",
+      "size": 3057,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/skills/frappe-v16-project/references/erpnext-domain.md": {
+      "sha256": "95331e8942fec71c4ab96f1d70e0c184025a6cad7efe6e4da5017cad342ea5da",
+      "size": 3921,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/skills/frappe-v16-project/references/migrations-and-deployment.md": {
+      "sha256": "32b00967437bc82ee98c283a1f2fdbfbca5a967fb23749830b027a6d10c77718",
+      "size": 3701,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/skills/frappe-v16-project/references/permissions-and-company.md": {
+      "sha256": "4b69d6a78a98de280659d77282f24d0238e54c53e4483583b6931874ad39ae14",
+      "size": 2852,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/skills/frappe-v16-project/references/ui-reports-and-rtl.md": {
+      "sha256": "e5411f567b824f42bdec3e39de505c22c300b34ad8bbb0c6fabc79c0eff2851b",
+      "size": 4434,
+      "binary": false,
+      "executable": false
+    },
+    ".claude/skills/frappe-v16-project/references/v16-framework.md": {
+      "sha256": "0fd26f6b51c87fd0b372fca14640aa61cd3533bfa3929a7bbf6aafa0cb36ad8b",
+      "size": 2778,
+      "binary": false,
+      "executable": false
+    },
+    ".editorconfig": {
+      "sha256": "166781bbf1b00bc87bcd6ceff068fcb83a97a1e98e3ec84dc5db311c676f6cb2",
+      "size": 406,
+      "binary": false,
+      "executable": false
+    },
+    ".gitattributes": {
+      "sha256": "8af7517e15f9be86570dde635202c435a3e2a1b6de3eb1f8d1cdba5e914fe60b",
+      "size": 1388,
+      "binary": false,
+      "executable": false
+    },
+    ".gitignore": {
+      "sha256": "38b797cd46368fbd1eadb2d5077ec8b262a06e38e9a9fa325f3918f803260f5d",
+      "size": 1745,
+      "binary": false,
+      "executable": false
+    },
+    ".pre-commit-config.yaml": {
+      "sha256": "d783031eb5bbe1690544d409e9a336ebd44ee40e02d83d7914abf3a61c47f1f6",
+      "size": 800,
+      "binary": false,
+      "executable": false
+    },
+    "CHANGELOG.md": {
+      "sha256": "7107e630d5c5da5096c319524bcdbecd9af67fff81336fe677aeca9238a6455d",
+      "size": 107465,
+      "binary": false,
+      "executable": false
+    },
+    "CLAUDE.md": {
+      "sha256": "0d4b151638c0d3334de1e3168afda923c355482ff860bab9e3556ddf7a1a38c3",
+      "size": 5441,
+      "binary": false,
+      "executable": false
+    },
+    "LICENSE": {
+      "sha256": "b001ace7f997cc91dff7b35894515ba6656b3638e6e1b48cecf2cd788cc76f3e",
+      "size": 1070,
+      "binary": false,
+      "executable": false
+    },
+    "README.md": {
+      "sha256": "22126b0987dc25b50df61d47d047ad9422a70784b461da6574ec3cd54bf0a52b",
+      "size": 87246,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/compose.smartprocess-logistics.yaml": {
+      "sha256": "a759a9993dd7e0cac9bf6e7ac1e269093c130d63702840360bed221b798179e8",
+      "size": 5667,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/.env.example": {
+      "sha256": "cbbec75325367acca7376c285710b47975b48f63b5f95047bce97b9bcbeacf78",
+      "size": 1775,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/README.md": {
+      "sha256": "cc3a862519676bfb358b4526e26dffaf14686df1df5d3dd0be65f6379b0ec7bf",
+      "size": 15015,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/cleanup_incomplete_site.sh": {
+      "sha256": "aa4167e74bfdcf1d5bef2e7c2d34fa3863598bad9bf2e1e41ec3b539db5181e1",
+      "size": 2596,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/compose.isolation-lab.yaml": {
+      "sha256": "c9ef6fe284631baec12474aacddfa4015c8bbf1d1c423062590693d8efa097f1",
+      "size": 7699,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/preview_scan_header.html": {
+      "sha256": "575ddd12409b54ee502e0d5777d00ad0eb498a11136e4affe24753a23ee1a472",
+      "size": 109365,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/preview_settings_restore.html": {
+      "sha256": "7c218a38629df9eb1d250a1b4d5baa701000e2501d648e0cc88ec2621046af30",
+      "size": 26650,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_batch_intake.py": {
+      "sha256": "5715ced095393cf6b37b7885ddcb6a9d26c9d90e6c9704733e093ee3c1a3d526",
+      "size": 30877,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_company_isolation.py": {
+      "sha256": "06ebc2485efa9aab5fd8f3c1f37e6f030c49cf5e31b1fe91cb01e787ed44c49f",
+      "size": 15037,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_http_round_trip.py": {
+      "sha256": "206d5ebd26243f9570bded77594ddecd4cf69a16d893e1b99f5204c1ed697443",
+      "size": 10879,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_isolation_cycle.py": {
+      "sha256": "d6c19cbcbfd7f5fda614251a0332092eae892c0f003ff5038f0c4bb3db6473c0",
+      "size": 18064,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_lab_authorization.py": {
+      "sha256": "bf6bb58a3290ce7e4cfeb76ba02eef4708749b030b8cc70bca85da50752f5029",
+      "size": 14480,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_lab_concurrency.py": {
+      "sha256": "167421e5dcc9b9c1e977b6f830c6e87720f5891bea25694b3b923e19744e35e8",
+      "size": 15634,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_lab_read_only.py": {
+      "sha256": "666d54078b277d7b5cfd74c790db79e77b0c14c6d889f9cb2323899b1e28b855",
+      "size": 5418,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_lab_recovery.py": {
+      "sha256": "6b4c20eca9d5629fad34321273fd60d4cb398a84f799b4bdf591310e66a2ca7a",
+      "size": 24429,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_lab_restore_history.py": {
+      "sha256": "2bfc3fbf0b494dfd39f996d9dc44750ed3e058fd666d98983cac044ce147f6b6",
+      "size": 18676,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_lab_restore_records.py": {
+      "sha256": "fa770333caa6b92716db6705f1078c2065a3f75ae86ffecc17a6f4f8d2bb0275",
+      "size": 21265,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_lab_transfer.py": {
+      "sha256": "39ca620d07967f1e131441cdffa5dcda798ee76b194177b286d53247ba526b94",
+      "size": 29801,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_missing_report.py": {
+      "sha256": "ab17e7ab0fc5349cefe6d7b97171ea8a7417a44c712eb1ab9ea3189900854de3",
+      "size": 17264,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_scan_logic.js": {
+      "sha256": "cd383d2400e1e62c25b71d7029581505cbf2f1152800a5eabec658c962d98089",
+      "size": 48719,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_scan_station.py": {
+      "sha256": "37a814b04514d085e066bd8f4a55f40f1061da37442704a272a8df856b8fbbca",
+      "size": 42306,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/lab/verify_transfer_logic.js": {
+      "sha256": "815423a57593bd6334fc931813d9f771e1667bd3ad5123d13a4ee682cf7f04e7",
+      "size": 15030,
+      "binary": false,
+      "executable": false
+    },
+    "deployment/smartprocess_logistics.pth": {
+      "sha256": "92c8886285f4654568f5dd2fe7b3366c22ea577dfe0ef22ed81a727508f58a48",
+      "size": 54,
+      "binary": false,
+      "executable": false
+    },
+    "docs/installation.md": {
+      "sha256": "1add3c44d9c29bb9929854a2420ab0f9f4eef834e5acd331e9588ab9e5a74974",
+      "size": 11587,
+      "binary": false,
+      "executable": false
+    },
+    "docs/integration-test-plan.md": {
+      "sha256": "8014ad666c24b0d5db73ee2b2249c938c05e8059af614a2ee761d1298a63f564",
+      "size": 23457,
+      "binary": false,
+      "executable": false
+    },
+    "docs/integrity-invariants.md": {
+      "sha256": "73c13452b1e744247133c6f673523fa45898ab89e335f009b9f69e7ef48717d2",
+      "size": 35301,
+      "binary": false,
+      "executable": false
+    },
+    "docs/recovery-test-plan.md": {
+      "sha256": "c1155b09562a218c8be3f07c17fa06570424954d982904524cfd08324c95dc02",
+      "size": 9535,
+      "binary": false,
+      "executable": false
+    },
+    "docs/release-checklist.md": {
+      "sha256": "3b76808b877dda8785547b85cdca91d12cca386d414236d41fd1a550104d5e76",
+      "size": 12002,
+      "binary": false,
+      "executable": false
+    },
+    "docs/test-manifest.md": {
+      "sha256": "c0207f2a89d6638a71a56cf52d5981c07fe348d64d1df6e37c0778bb2f6c592a",
+      "size": 83644,
+      "binary": false,
+      "executable": false
+    },
+    "pyproject.toml": {
+      "sha256": "9c859588836d1bcf4318a8f5634c1dedb913a7668df0ddcc3d061405fd463d4b",
+      "size": 1439,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/__init__.py": {
+      "sha256": "a8186deacb8ff8ab2ae786a355a5bf5099ab674405bb1fb6100a53891fccde80",
+      "size": 406,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/api/__init__.py": {
+      "sha256": "71f8bc2bb29c4db06725ce7e724cd5618e9dca59da0f4f456c23779073898859",
+      "size": 750,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/api/endpoints.py": {
+      "sha256": "b2b01be5870c367f9e504cc9b0f4d9274b17fbec9cbbec1bb13e7ceb179d1aa4",
+      "size": 75558,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/api/gateway.py": {
+      "sha256": "e339a89b904a728df06630b71bad6d05838c4b28d47eeba1ee9890f450add1d2",
+      "size": 59870,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/__init__.py": {
+      "sha256": "d1e8960e405c84246ca777f9c95959fa1a96221da253a2b6ddbe8f13758670c4",
+      "size": 1368,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/archives.py": {
+      "sha256": "bcfebfce94e9585d0e757105734cf8642d431e8b3214dd7a32daf7672d87a617",
+      "size": 13799,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/assignment.py": {
+      "sha256": "9b5005740955873a8905118815d5d2ee940fec1ef59f32267a97e9a22e6a8ee1",
+      "size": 8895,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/authz.py": {
+      "sha256": "f40a840e620e6fb214c05b61c46a2e8f285f624a8053e2a260396a5751c53ec4",
+      "size": 20074,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/defaults.py": {
+      "sha256": "3c1064352d175a04bb284eadeb19903eb4a32aac9436965ec64e5fbc206619d7",
+      "size": 1799,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/delimiters.py": {
+      "sha256": "e159e7160f1ca24e0c197161d0755dab1f31e028aa4da5f5f29b910d9a6375ca",
+      "size": 10115,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/delivery.py": {
+      "sha256": "fabcd30a04b5e8572b4c7dc6c06c1860f20d38a9423260567819f2d19bca227c",
+      "size": 10912,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/eligibility.py": {
+      "sha256": "1859b7cab12a954f5217d5fafdc2c24e7fc602c14a325d7dbd3438ee3f1580d5",
+      "size": 7410,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/export.py": {
+      "sha256": "73936bfb1e2f6759c34a9dd39e601a33859181039575597100d84a60ff3dd3ed",
+      "size": 51424,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/fulfilment.py": {
+      "sha256": "b29f84fb013265fa6a390a9d809e3226d0a64cd518c5c2aee5e3aad32e9065e8",
+      "size": 9075,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/importer.py": {
+      "sha256": "bb8659b87eba75d710b13d50a92fcc86e92821c0c1f2e577b9328eb784c38bed",
+      "size": 19039,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/integrity.py": {
+      "sha256": "32c9081f3da4fcbfe3a16497971911cf4835961ee794e4eb11bfe3abb8396e4a",
+      "size": 18364,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/interop.py": {
+      "sha256": "ec0655e8c5239da28e9600e33bff5bb8db58c00b60aa759de5644789b5ce1e43",
+      "size": 17944,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/inventory.py": {
+      "sha256": "9f557036101f353fb39c7e7967ff0c37b7542e0b9e449719aa940b61688f399b",
+      "size": 9991,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/limits.py": {
+      "sha256": "a8037cb7ace892ccef7cac26bbd36212ee6fce2f58e70d889f6d97ae87941a5c",
+      "size": 4664,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/markers.py": {
+      "sha256": "6aecfab9018d959a0a63681f2af7f628b2fbe42c9690a5db0511979ab2e35c40",
+      "size": 6734,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/measurement_totals.py": {
+      "sha256": "7e9b4d27dcf84c4cfc53ff4e1d23e50d6372f2b8cbb1900447c6d28914dd1df1",
+      "size": 7210,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/measurements.py": {
+      "sha256": "18488071315e3dd04d16de4859deadcbb7e895a539a7c033a4caf73d53dd5751",
+      "size": 7572,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/normalization.py": {
+      "sha256": "110a5ef93c7b8baeb4954fca1757dcb248860e42b1e2bcdb53464c9345ce1f18",
+      "size": 9795,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/orchestration.py": {
+      "sha256": "95725e19e7e1222374d912c3839c642eba1ccb2a5a637b5200066cee22f83cd2",
+      "size": 22884,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/policies.py": {
+      "sha256": "7b19b8739a0ff14af1882f4e15eb13cc3eec0c84d9ee126a9edeb4fe3ec2b026",
+      "size": 2138,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/procurement.py": {
+      "sha256": "6c4c4051b0293c91dc0b0197caa1244fab67ac6f2be8e310d907e36b59db038c",
+      "size": 21254,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/quantities.py": {
+      "sha256": "78901854a3a159beb374900a9f9b83e127b23db5fca03486e8950693e4d39b36",
+      "size": 4466,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/receipts.py": {
+      "sha256": "24938357a1e41756ef5cd418009b0fe39b691b706908f2c569e155e9a672ff6c",
+      "size": 10628,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/report_defaults.py": {
+      "sha256": "0a642f7dcab89f061737ad1205aa71847d6bd6d56666180ed0fc718b8b17aec7",
+      "size": 2713,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/reporting.py": {
+      "sha256": "8358a592d5213459c5c9c3da388f9e87d2257bddabd17c99af0087fde7bcddc7",
+      "size": 10143,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/reports.py": {
+      "sha256": "346e25441f2d2775ac56a91f8e3cb538868034bd4101c70fc98f551bbeb43b1b",
+      "size": 24585,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/sales_visibility.py": {
+      "sha256": "295f7f7f243e7c89ae1965c9428bd4a35181776fe24ab9ba668c9c7676dd07c0",
+      "size": 1904,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/scan.py": {
+      "sha256": "7d55a010fa61b752a86f9ef45c81b8cb8f86b616f9564315b83ee4506dcd98d1",
+      "size": 5969,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/selection_filters.py": {
+      "sha256": "7574d3e42f6f950029d2aeacd178f86394acc38ef27558f498da460ab4d89649",
+      "size": 1185,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/serial.py": {
+      "sha256": "873a1ecda4a809ead5554015ca0817deb2da8c503d8552a55595d6b825ca3c3a",
+      "size": 4768,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/session.py": {
+      "sha256": "f0a83b437c2e083b3d0a20fd8f69d6cf237eedba40979b908a6e7da79d7a28c2",
+      "size": 9969,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/spreadsheet.py": {
+      "sha256": "78ef7dba2dc1ec704ab4e6156c7317d280eaa623183b43dfa80fbd4db2bb9e8e",
+      "size": 12254,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/stock_search.py": {
+      "sha256": "c88ba111843b5256962819e87d9298b488b0aa64b418f7b0a142f2314e58401a",
+      "size": 4928,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/textfile.py": {
+      "sha256": "9dc9e09c351f064c9a8986c610af6b1d8889b8bc0c19d39c4ac430984c8c9943",
+      "size": 4535,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/transfer.py": {
+      "sha256": "f2c26d2be2b7147d435241c2cc21f278af29cacd16cbc69f5b07e1eeec35c33d",
+      "size": 33539,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/units.py": {
+      "sha256": "6e3965c30da31a3ef276eb677c5ec43c413d3b6dcb0a4f89f2325703de844713",
+      "size": 776,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/core/validation.py": {
+      "sha256": "4a483eb03b10fb09de2f20b2c639e5e7278ff1cff25f1a2e9acd00dae43fea67",
+      "size": 18301,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/desktop_icon/سریال_لجستیک.json": {
+      "sha256": "288b3233642cf4876d6ea5c62c905eeb4447f28cc5c13020b6a79ec1e0e8c7ba",
+      "size": 689,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/desktop_icon/لجستیک.json": {
+      "sha256": "abd692eba5de7d876631315bed634caddc134a4406594b673ac7febceca522d7",
+      "size": 631,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/dock/smartprocess_logistics/smartprocess_logistics.json": {
+      "sha256": "c186587e6c47f01d14e07916d21e5aa1a15de43a6d6d8a3d6c1261e159e63df8",
+      "size": 502,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/fixtures/property_setter.json": {
+      "sha256": "b473116c6bd1d966f1b321d95797d4b88ce38dba4d9e3948814eb8f80c8e554f",
+      "size": 487,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/fixtures/warehouse_type.json": {
+      "sha256": "a97f522351edced79c4086db5b79b5960dfd7b8b9e436dfd1d8fc3d578c86240",
+      "size": 95,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/hooks.py": {
+      "sha256": "abd631eb27e6999be3f6c1960ceb28f87e69463ee91e2fe3eeb48d37032ebdfb",
+      "size": 10975,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/hooks_composition.py": {
+      "sha256": "bd334528e974f055ac92515bbbc77f533669a8e4c5eb6cdde03fd2517058977c",
+      "size": 7982,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/install.py": {
+      "sha256": "d64e56c5fb23a412b1edcc965ab9d7b830df9555e06c8467fc5faa2d0faa70f0",
+      "size": 13748,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/integrity.py": {
+      "sha256": "6e7a3358980ca31260715cfd95d56cb7251092d0a51bd5a1d74ed75caa222216",
+      "size": 12820,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/interop.py": {
+      "sha256": "8d13e74a6fe1bcbfa43a9ca6dd8b2f5597671a107535569ebf1b75671f426904",
+      "size": 2409,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/locale/fa.po": {
+      "sha256": "683b3f09f302dcbbded2b49a4620c450ed5f0c686bc3c9f29c8a7356a2f5f55e",
+      "size": 850,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/locale/fa/LC_MESSAGES/smartprocess_logistics.mo": {
+      "sha256": "93c0ae60c4d10cbd99eedfb65ec9687adf74a5ce285f16c5f80f7a9def1b9809",
+      "size": 530,
+      "binary": true,
+      "executable": false
+    },
+    "smartprocess_logistics/measurements.py": {
+      "sha256": "57450b62c213c03401a39ff747710351a67b8abf63001a1f9e6ce7655a9346bd",
+      "size": 3771,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/modules.txt": {
+      "sha256": "9734ac1e3a4eb4642fdb5d342fc5a8f6a81842c0ab0a0b828c4049370cddad13",
+      "size": 23,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/patches.txt": {
+      "sha256": "b7306313fd024150f5ed88b696f811d66350365770b3fd9e7a988d38c4437202",
+      "size": 155,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/permissions.py": {
+      "sha256": "e13ff232185dfb6ef07f49c61f20b2d430382cfcd220ccfe2b49af18b3338a05",
+      "size": 4294,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/.gitkeep": {
+      "sha256": "382d269c9dd170bfa16a5e8b692887370b53388507cb6e636607664093287a26",
+      "size": 247,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/css/logistics.css": {
+      "sha256": "00bc3c981b1c587728733bfd3ebb1309fdc96ffb51148d94fae744b9d55379f2",
+      "size": 20125,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/logistics_settings_classification.js": {
+      "sha256": "7950992d5390ed118888970337cd2e934bf9612838c273622f4c3223fc750308",
+      "size": 2859,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/logistics_settings_dependencies.js": {
+      "sha256": "fc145cedf0eecfed3f00db6ddaf32e89be35d6180cb1914322565f68bbc92245",
+      "size": 2975,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/logistics_settings_transfer.js": {
+      "sha256": "d61e576fc93509a0d653298547d64d6dcda1028e47c1a75e04e24be4c7b52608",
+      "size": 12918,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/purchase_receipt_measurements.js": {
+      "sha256": "feeccf684d00c9bd22dbb66a4d6c92a4066d1ef12a629acf806e2c0cbee09601",
+      "size": 4298,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/purchase_receipt_warehouses.js": {
+      "sha256": "431244b1eadd8b9c836fdc5f6cecc62d5a47ced8becd56d54904a636c7aec4d5",
+      "size": 1411,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/quotation_stock_visibility.js": {
+      "sha256": "ea13e8bfc2f83dd6b1a8e1abc8f0c86d844ad512a2c1d59e84bad7c4210eda77",
+      "size": 1680,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/report_defaults.js": {
+      "sha256": "9c577ffcdb029779fd91df30a367c20cb066f1ccf65a5a4fb99b360621910179",
+      "size": 3025,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/sales_invoice_serial_button.js": {
+      "sha256": "5093a694450932c0bcdb0b828c17a39ae1a6a21c40c2b357d292c16dd26a7513",
+      "size": 120933,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/sales_invoice_serial_transfer.js": {
+      "sha256": "13885bbdba3b09047bddc5d00a7ca10d4ec9d24e920beb8c08bfbf968395ecc7",
+      "size": 20421,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/sales_invoice_warehouse_stock.js": {
+      "sha256": "e13c8948e0ff827bbbc00b673a29feed605300e517dc6a031200317345fdb825",
+      "size": 5076,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/sales_order_stock_visibility.js": {
+      "sha256": "b07d2e475a59015e9e531e2de11192b0dc33fc70e6143eea753cdc855ada51dd",
+      "size": 7307,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/public/js/stock_entry_item_stock_filter.js": {
+      "sha256": "ab865ca9983b61a4847c437114adb4a99bbbd29c379a95101b39709afbaa0ac3",
+      "size": 4513,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/purchase/__init__.py": {
+      "sha256": "2dcbeda6b07d4fa29c285caf070b40badbc807d452856b920f8fcb45487b290a",
+      "size": 243,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/purchase/invoice.py": {
+      "sha256": "1d3ec3366b8f18197bd5685b45a8db7f63bdf20e7333d9ae65d68c91dbfc61e8",
+      "size": 3423,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/purchase/receipt.py": {
+      "sha256": "47e6be7a7565816667dc3dff4957cbb159f19b97f12f9243339a020f0a2e0a6b",
+      "size": 3147,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/purchase/rules.py": {
+      "sha256": "7c62f1e9ba3e69f969a62d7175550e9466edab696511553d47e9f3131ec9e881",
+      "size": 4422,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/serial_link.py": {
+      "sha256": "9119032311df52b5f54b0db9e2e94920f49d6dd815e19b044e1b88e42b351e82",
+      "size": 20202,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/setup/__init__.py": {
+      "sha256": "e5c6b8e4e6de1ff9cb8319dd944352fe5db519cecd75531c9a4b60fce8a5a5ed",
+      "size": 523,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/setup/constraints.py": {
+      "sha256": "3424fffd156f2fdc025ac149edfa8346479fb38a890bc5c9c9767ad7fc7a25d4",
+      "size": 7023,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/setup/roles.py": {
+      "sha256": "c7a2dd431dc976ed8c65041ecfde1dc990c0c9b7553f9360f0cb0c8f497b3441",
+      "size": 1680,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/setup/seeds.py": {
+      "sha256": "292c2604663496dd183b8974bfc763e6b32589e68d2a4aa20398eaaa729356d1",
+      "size": 7125,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/__init__.py": {
+      "sha256": "8c8a740c42a433002f079bb7c9979ef31be26511de94ebc366cdb588dc7736b3",
+      "size": 204,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/custom/item.json": {
+      "sha256": "92fa917aedbd40d69150a2d7ad52d1cd993b89fddba741f77375825f3291529c",
+      "size": 4031,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/custom/purchase_invoice_item.json": {
+      "sha256": "87fcc88948ba0e39587990ac71fdc6d5dffb2fdf56ba810baca3a6496ae8f597",
+      "size": 3114,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/custom/purchase_order_item.json": {
+      "sha256": "0ee34850ea7e0ad410aed39e1a89e814494a4fd4eea9c8adf4a2f3ec6efd3922",
+      "size": 3098,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/custom/purchase_receipt.json": {
+      "sha256": "b052a4a558ad67d326690e60b71d9e83b561fe7aa4e47f30035c510e7ec0b0fa",
+      "size": 560,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/custom/purchase_receipt_item.json": {
+      "sha256": "614eaf1a41f72cef94f5e76c3d87ecf1db8cf907a1ec1b2fe758bf8d92e6ed7b",
+      "size": 3114,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_import_delimiter/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_import_delimiter/logistics_import_delimiter.json": {
+      "sha256": "ea5516dde651b5f7c460dc005d7d36969a09eb698d3625091cfd4defb9fd2695",
+      "size": 1244,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_import_delimiter/logistics_import_delimiter.py": {
+      "sha256": "5de65891d3b68c68e09f7447f9b8a89b975205e826e19a2a128174ac7d17c8e9",
+      "size": 621,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_import_session/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_import_session/logistics_import_session.json": {
+      "sha256": "bd444fe4fc454b0b84160af12dbea090618c94998bfe7e9d0393678d1de51044",
+      "size": 6087,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_import_session/logistics_import_session.py": {
+      "sha256": "14a0a3383cd321789cc0a9b6387875d4ec4884e70f3ffe8f5fbc8bd017cf1991",
+      "size": 502,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_item_marker/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_item_marker/logistics_item_marker.json": {
+      "sha256": "c2dc55a376068121cfea6f3c91b588671876fee93e57b87c65dff5a64e8352a6",
+      "size": 1268,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_item_marker/logistics_item_marker.py": {
+      "sha256": "ffd21381ee77061e094c9267aa77b686abd647b0298062203f8f2680a5892186",
+      "size": 495,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial/logistics_serial.json": {
+      "sha256": "87cd9438dea6a7019eb2f77c21069c3faa149315f775cffdfa493c3f842ca6c7",
+      "size": 4746,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial/logistics_serial.py": {
+      "sha256": "4f0b756cf942148dadc6aeed0c3177857c76001610723976d734ebb1a5839abd",
+      "size": 708,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial_assignment/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial_assignment/logistics_serial_assignment.json": {
+      "sha256": "8d86742af198090bf732f1f31d08171a0ac1d80398a5e768dbd20ec613103104",
+      "size": 6733,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial_assignment/logistics_serial_assignment.py": {
+      "sha256": "88401186301e075a7d6201ce98e823e079f433de04d2f7fb7e155428adba3d39",
+      "size": 486,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial_transfer/logistics_serial_transfer.json": {
+      "sha256": "7a8103bd9755c02630057a9ce03e3b230dfd1b7f61c94607d98783f57fc88bfe",
+      "size": 11256,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial_transfer/logistics_serial_transfer.py": {
+      "sha256": "062ffcf966c4f6a584bd38d1eac300e3afac4ccc987bced9ad6144d86c1feb05",
+      "size": 489,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial_transfer_item/logistics_serial_transfer_item.json": {
+      "sha256": "e0de6d6b74567745f007ba40c377363bfbbc08bb0fe3e3c424f9e64ac064193d",
+      "size": 6142,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_serial_transfer_item/logistics_serial_transfer_item.py": {
+      "sha256": "78c5a6c3e12719b433c1e3dca0d019fa10416983b35f409f2d207ef6a9a50c99",
+      "size": 503,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_settings/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_settings/logistics_settings.json": {
+      "sha256": "7834c8120344a7a73444e981cf529842c81c7feb3a42c99ae13d4dff2f302be8",
+      "size": 18635,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_settings/logistics_settings.py": {
+      "sha256": "c168214297cd3708b16ae2859e974e61d0110a8b013c48fadff195d710937e27",
+      "size": 695,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_warehouse_classification/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_warehouse_classification/logistics_warehouse_classification.json": {
+      "sha256": "6caee6110c17febddd37da4100f2e1b40fd54079e76db1d6c9145ec3016f2c6e",
+      "size": 1368,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/doctype/logistics_warehouse_classification/logistics_warehouse_classification.py": {
+      "sha256": "e69e65014605bbb8e7502c52951f5e16978b9889f22983b1560fee12ea1eaf40",
+      "size": 499,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/inventory_and_procurement_dashboard/inventory_and_procurement_dashboard.js": {
+      "sha256": "437e151ceb44aa4003de20453ae9e1c45b17cf50a27d453f5af5c351e2030070",
+      "size": 978,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/inventory_and_procurement_dashboard/inventory_and_procurement_dashboard.json": {
+      "sha256": "844d68c3d3789b44a3b8b9675281027a04a0257bc120f63c21ddc4757f35e9db",
+      "size": 520,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/inventory_and_procurement_dashboard/inventory_and_procurement_dashboard.py": {
+      "sha256": "50aa80a2580e5d31f13f9e032c00bf22c8148c027463b710c6d6b410cba0d2ff",
+      "size": 2289,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/item_weight_and_volume/item_weight_and_volume.js": {
+      "sha256": "7dc8fffa81c6083c4b2997e2ad75811542a086ef62836f078ac96834095ef5e4",
+      "size": 1460,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/item_weight_and_volume/item_weight_and_volume.json": {
+      "sha256": "5b3fa8206acfe5226e3db38da397ff4a2859e6e791158bc3e30b523c4a83eb58",
+      "size": 570,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/item_weight_and_volume/item_weight_and_volume.py": {
+      "sha256": "a630d3d65622220ec2f10d8ddee52f61699ec5dee2feb92307c8030b95a4cea8",
+      "size": 4461,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/missing_sales_serials/missing_sales_serials.js": {
+      "sha256": "f8836d09f03fa8175c02bf92309ce04fd79a05c8299ec4bd60a7e3eb3cfbb78d",
+      "size": 2709,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/missing_sales_serials/missing_sales_serials.json": {
+      "sha256": "b1d366eb29f586f6128f92d6dbfacaacb5c8ab4ef8f73dd53bc3fdbb94c758e2",
+      "size": 673,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/missing_sales_serials/missing_sales_serials.py": {
+      "sha256": "360ebd6cd4e8001616d75575492db174d3ff84c55d9e9152bdcdd1aa51b0c7bd",
+      "size": 6470,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/procurement_shortage/procurement_shortage.js": {
+      "sha256": "cb93b3d608e07d4ffe64496d43854dc2cd2d281939145d1c6f0980dba74aea2d",
+      "size": 963,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/procurement_shortage/procurement_shortage.json": {
+      "sha256": "1a1ce32cd646da25ee26e11c5e9f455930a50e53f0affc5749b994dfabad9216",
+      "size": 490,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/procurement_shortage/procurement_shortage.py": {
+      "sha256": "65fd5e73548423faa4737d614b9e034e6d56afaf0fde0bb50aeecb679300065b",
+      "size": 1662,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/purchased_not_received/purchased_not_received.js": {
+      "sha256": "05de3bf9b4bf81c62ba61d2911589f1cceb0c47fe40de87208a7a1f8ee5cc1ce",
+      "size": 2878,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/purchased_not_received/purchased_not_received.json": {
+      "sha256": "9b74a7fb78d0f1a6e3ffdffe93a10ef8bc071290aa98e46a4f6deff16c2325f3",
+      "size": 647,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/purchased_not_received/purchased_not_received.py": {
+      "sha256": "2532e982f5fdc283d5b87dd8749e36ae72622caecc787912f783b18acedb97ee",
+      "size": 2662,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/sales_orders_ready_for_invoicing/sales_orders_ready_for_invoicing.js": {
+      "sha256": "64cffb61564ab5cf0f46df16eefece3b3020e26fd00212b1a4b11260d10f89d3",
+      "size": 973,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/sales_orders_ready_for_invoicing/sales_orders_ready_for_invoicing.json": {
+      "sha256": "f0e21d67d876c942a48f2c95405997fa17cddf06fd61a3b0062ca24fe2df15be",
+      "size": 608,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/sales_orders_ready_for_invoicing/sales_orders_ready_for_invoicing.py": {
+      "sha256": "9fde66f02a1aa5792ef5c735883b33b5b7150141b14ab457c0b104633b231807",
+      "size": 3426,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/warehouse_inventory/warehouse_inventory.js": {
+      "sha256": "5c4545f72e9785515aa4ccd9bb4a7505d59738d40fa5b14ed6f3ad36a1a979c6",
+      "size": 1450,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/warehouse_inventory/warehouse_inventory.json": {
+      "sha256": "2f622fc0f211725f74a2fff57c7451b0f41fd288dc6fb136dba455727a0dc132",
+      "size": 487,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/warehouse_inventory/warehouse_inventory.py": {
+      "sha256": "34bbbd082841daad23c27a17fe6874ae473e63271d09e639acf1e716e36c73e4",
+      "size": 2042,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/تراز_موجودی/تراز_موجودی.js": {
+      "sha256": "62b2c7e098b872224f2b8fb5335ad00b4d16638c2754aedce4734314e9dd212d",
+      "size": 2174,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/تراز_موجودی/تراز_موجودی.json": {
+      "sha256": "5c9b237305736f3af7f9505ce0ce6f7b3c46cc106cd33e8e036e9e4d2e7f802c",
+      "size": 499,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/report/تراز_موجودی/تراز_موجودی.py": {
+      "sha256": "954b24626683cc45ff76f42e139d14d89d22a3289c46cd2eed6e36f4d93b80ea",
+      "size": 3540,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/sidebar/smartprocess_logistics/smartprocess_logistics.json": {
+      "sha256": "a206fe0247544e6de846acfd1914fc81b17605ef1c5cef651aa56c37cecfc5c0",
+      "size": 11230,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/workspace/logistics/logistics.json": {
+      "sha256": "1a000c7e0f499eb15dae059d8723ced5a69581cba54ff8ab0b0e6639f8ee79e2",
+      "size": 3039,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/smartprocess_logistics/workspace/warehouse_and_purchasing/warehouse_and_purchasing.json": {
+      "sha256": "4a203f4a5599bced745d86c748e5705b0db3d4a69f4ee7392f548b7e8617df61",
+      "size": 4974,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/__init__.py": {
+      "sha256": "beeb050d0e5ec3f1db886f789945ce7c4eef5fa31e36ad24928782c1bdb62a5b",
+      "size": 1189,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/base.py": {
+      "sha256": "803ddb1bb4c59df71694dcd21db02a0e90d9b18735268671d6caa98a74840562",
+      "size": 773,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/fake_bench.py": {
+      "sha256": "397b265f711b0ff2a9dc10a52a3822be6e1d3c389785f05e5e14a05c2fc03e47",
+      "size": 22724,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/fixtures/synthetic-workbook.xlsx": {
+      "sha256": "6e5b0f99a0c65360155153cc05be77e3cfa9aa3bf02e8ba415d7126e3b741130",
+      "size": 5178,
+      "binary": true,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/schema_checks.py": {
+      "sha256": "6555a4256156e054e99714edb2f11ceb5917bd2deddfcace90e50d8f77c61029",
+      "size": 14642,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_archives.py": {
+      "sha256": "bc05e27943bec8dfa0ea55ae69fe6387d560558e82ee5110fe3bd0d4387b92cf",
+      "size": 16683,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_assignment.py": {
+      "sha256": "3430ffee0bc4992081d1f6afeace166a1955c82076382917c0cca01d751ae79f",
+      "size": 4884,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_authz.py": {
+      "sha256": "3cab63f402a8ff47ddc8d14ea92c8682bd0c40df40f317d1de292c0a2e9be1c3",
+      "size": 24679,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_classification_settings.py": {
+      "sha256": "520f96be891656d88b8cbe0e1af0c4d6ae1c19bd7ff81a70388dd2fca429555f",
+      "size": 9960,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_collation_agreement.py": {
+      "sha256": "21ad5f5a41b88df33fcacf502118ea56500cd55460a8e3c46947a1913f1a8271",
+      "size": 6512,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_company_scope.py": {
+      "sha256": "ad62894f878a5615ad50f86bd3f6eae918ce9f58568bd85645d97b354f763f67",
+      "size": 20407,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_core_serial.py": {
+      "sha256": "f9341c2adcdef69f68aef3b381223110e8f63c84207283e00e3d75d773ef32cd",
+      "size": 3978,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_delimiters.py": {
+      "sha256": "da24ebb2275128fd3a661bbb3d2e0cc69200ae81aa9edb973b95d57093a93794",
+      "size": 16372,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_delivery.py": {
+      "sha256": "4996d87ef927190e528901fa9ed7b222431dfdb3d35a0a1c1420fcfbe347145a",
+      "size": 11752,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_desk_artifacts.py": {
+      "sha256": "12778573bce26d3728ba9acaba0b28e5de161400a577d3cfeeca6c763df24f4e",
+      "size": 42584,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_doctype_controllers.py": {
+      "sha256": "bf28733d723577d2621bf1e172cfd7887cb29b0a9ff2b7f1aa1060872ac020fd",
+      "size": 9363,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_doctype_schemas.py": {
+      "sha256": "e38445227e00fc91739c479b3bb495f233019d38071b0a2672ece0a4cdb343bc",
+      "size": 8638,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_eligibility.py": {
+      "sha256": "838eb02e94028c4f6f134e83301f25fea8be673a8cad5af8f3b1a1ce0d7c8400",
+      "size": 8240,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_export.py": {
+      "sha256": "74bda4b3d6ca88550e783add1f84bfda9f2fe2dcefe87dadb67e96a1010497a0",
+      "size": 56710,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_export_records.py": {
+      "sha256": "9ab23ba952722bc8eb759873e41f6f6f3790dc3044064a6cf263e03f891cead1",
+      "size": 15376,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_frappe_imports.py": {
+      "sha256": "a2d400bd96635e21837977b8e871756a1a7951569572d36ae5058c4fe3d7abaa",
+      "size": 32023,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_fulfilment.py": {
+      "sha256": "d020a5f2eca7b4e214e5e3b680cbf0d02304b0062fd0be65014a9a020c959e28",
+      "size": 14115,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_importer.py": {
+      "sha256": "385c734cca931d41bc9e743092db512d644e644c2c35ea3337234ad6dabe72ea",
+      "size": 17032,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_integrity.py": {
+      "sha256": "dac4c0341acadfb749195c460f4dcdff36b4f5d05acf4a0831b2d4a9f022427c",
+      "size": 21382,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_interop.py": {
+      "sha256": "b3f04a18d35e41eba07ae4929b381d5eee39916cbd771a573c4f1af1f41e8298",
+      "size": 11592,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_inventory.py": {
+      "sha256": "93ea8a4f2fd7c96e5fb74d0110204ee95df16bdde9bb4266a836dd2cea4e00ab",
+      "size": 9385,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_lifecycle.py": {
+      "sha256": "dce3b67c4cc7777d349168f5970e97c2b861c52242a096ec02e60cdbdc613794",
+      "size": 35548,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_limits.py": {
+      "sha256": "168d0ea790b313a97812f23ac176e732ac9d90d18848d38483b6f04cb90773e8",
+      "size": 5028,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_markers.py": {
+      "sha256": "8e65d63bc2f9f793f0da1fdffbc2505fb89e90cf818f16f63c657476dd3f4e7a",
+      "size": 6958,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_measurement_report.py": {
+      "sha256": "b0874a5be826c443fe748cdd229f6c8b1c13f21422b2bacb14941a83ee0af1c7",
+      "size": 4999,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_measurement_totals.py": {
+      "sha256": "3a3e5d1785ea40231ee3763f1b0a4fd5caf31b05a391b0aa15b8ba7e97a0c501",
+      "size": 6398,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_measurements.py": {
+      "sha256": "633a15da5d741849ece219564f7be554c0f0e43cb6edd8a869fb4bc03fddf55b",
+      "size": 6341,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_normalization.py": {
+      "sha256": "be2605bab5efe1da139e4f8501a6fd3da978b7d8cbd7285f0fd41db045ebd82d",
+      "size": 8107,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_orchestration.py": {
+      "sha256": "0251b2dc1c8793a76e5ae5aac4e6f3932f6259c88c1c5b74161daf3b8549925e",
+      "size": 23050,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_policies.py": {
+      "sha256": "ee84d2048d0a35838761335f6d3f67f1284e3fc1d1db49f1ff1f14d9b5e7b125",
+      "size": 2432,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_procurement.py": {
+      "sha256": "b972751e52a4cef07b736e20a40aa9b1be1c706bf9fefbf35173fb433e93eac0",
+      "size": 17804,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_purchase_rules.py": {
+      "sha256": "f72c5acf0278a306f81473498b6a691c1893e5507d8d8aa991fec3c9a5276647",
+      "size": 11295,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_quantities.py": {
+      "sha256": "d9adfb9e96f79bdba3403708309f948cfd615ce1c39d16756fbbb21c8b11e81c",
+      "size": 6026,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_receipts.py": {
+      "sha256": "93506dfb1df5978d6524d91346cafb91f59006536810f2792e733a5f0b3e9db8",
+      "size": 14020,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_release.py": {
+      "sha256": "7fff4bff38167a918214758249268cc249b5241311416c86f1e8b25e4ca41375",
+      "size": 2960,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_report_defaults.py": {
+      "sha256": "ffe039939611ad20668ab07a2f512b7f95bab57123040f8014ccdc82a6688607",
+      "size": 4950,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_reporting.py": {
+      "sha256": "ecf58ef33dae9561e813db7726f165548e75953697d4d21e580861350c4994bf",
+      "size": 9223,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_reports.py": {
+      "sha256": "3d204235973c0396caffa26f348e1ab812baca028b912207cb5f804d4816b005",
+      "size": 24913,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_sales_visibility.py": {
+      "sha256": "7cdb7d44ddf638a7d0c4d0835f376ac9d1dc74b6edd75c9f742a50e380c9454e",
+      "size": 2544,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_scan.py": {
+      "sha256": "0b5efcfacf75da7dbae2848744956313d46105f8c5b4bafcf580ae9d1f3d9c4b",
+      "size": 7430,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_selection_filters.py": {
+      "sha256": "7be436de33f1729f896fd500a31b36e912beeb74d8cfa69ae422b7f468aafeb8",
+      "size": 2608,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_serial_link.py": {
+      "sha256": "2416c9b8eaca696fee8361d39138d988244c851bda0372ad7e629176adbe021c",
+      "size": 11467,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_session.py": {
+      "sha256": "79fc1211ca4751c220ac4ad82452a1f2bd16229fc262ce06b0dabce217e78526",
+      "size": 11411,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_settings_layout.py": {
+      "sha256": "ec1a745651674a4999ec60849d8b4be065b7b08f73f8a45835e1f6d9f8abd81c",
+      "size": 7067,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_spreadsheet.py": {
+      "sha256": "3a5f4edaa479b06f61666bbfb1a082083ba48e8f8c4f6ba9c42e0d08494816bc",
+      "size": 23182,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_stage_c_artifacts.py": {
+      "sha256": "a09a27c7a7505476c390cad2f450d0668f040918bd9e7311fad8254003eaaac8",
+      "size": 21222,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_stage_d_artifacts.py": {
+      "sha256": "013b78566bd115814e13f06769786d09fbd2006c1f153531832d8940ad4130c9",
+      "size": 9683,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_stock_search.py": {
+      "sha256": "910464ec55e9fe65b0cab8c6e17c383a29a9b9752a1f38d21280ceae4a01cdf2",
+      "size": 5212,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_textfile.py": {
+      "sha256": "3aed41746a0f253747c43a5ed982e4c2d0bc131cae6f92e00c3c7909d312fd06",
+      "size": 6389,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_transfer.py": {
+      "sha256": "36dc7b7aab57ce27d87bb967844ffdbee3419f789199958318aafb3bbadfe640",
+      "size": 37085,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_transfer_reads.py": {
+      "sha256": "1a410a48bdf2a316f40c811ecf717a5734125a7e07e6351a14282fde48f56b86",
+      "size": 5301,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_transfer_schema.py": {
+      "sha256": "fbba18b17f86aaedf45cd5ff397814360228a7830d4315df29e13056c1ba25f0",
+      "size": 13727,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_translations.py": {
+      "sha256": "304857dba51fd37482350a2c91a8832e070296be23234705cf7e843826ca7089",
+      "size": 4165,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_uninstall_cleanup.py": {
+      "sha256": "be6895968a7881ecd15595b902f6855812c07e6228c5ec5f72779a01bf450956",
+      "size": 8121,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_units.py": {
+      "sha256": "ba32b94d9df501f940cf0dec8542d99a6aea3c1589764ceb9f42aab2395a831c",
+      "size": 1409,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_validation.py": {
+      "sha256": "ca7f69229765d003e6013f1e457439edd25ff2bc021e92883b2487635d42ca49",
+      "size": 20206,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_warehouse_policy.py": {
+      "sha256": "eb6bc4cb432b998b750a78d9df4a5e698cb3f278081c570fcefb5ff861d1a9f9",
+      "size": 5017,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/tests/test_warehouse_type_fixture.py": {
+      "sha256": "af352ee0019cd6191396349184510e5b867eee5ca4ebffee82646343a6fb7b46",
+      "size": 3483,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/translations/fa.csv": {
+      "sha256": "88aaad90d5ed121da86204c505e0fe268c043e99eca06d7a53b8096eb72c3ece",
+      "size": 610,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/__init__.py": {
+      "sha256": "cf0209820e582d0a553a9203bdeeb02cd4da0bb46f286dae562f658b83c72254",
+      "size": 358,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/classification.py": {
+      "sha256": "a338b92747b9d2586b5e6f9172df9bd2bf7283641323e4dae4119e2c671f9c66",
+      "size": 6879,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/classification_settings.py": {
+      "sha256": "838da70d3082e73db14adc5b301b73044f435626dc17ab2ef513abea3f769ff0",
+      "size": 3762,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/company_scope.py": {
+      "sha256": "8c7c225234905db20d103c40f3fafde1d3f03e1f92f8b77849390b9b1bea0346",
+      "size": 884,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/item_search.py": {
+      "sha256": "34e05ea767fdb3011e64859320fa3ffa8694e337e1b7c8a9d0d2c30f1cbb809f",
+      "size": 3272,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/measurement_summary.py": {
+      "sha256": "53f289035fb32bee1f5a9c2790e8908bb10a682a8792b0cc59811ec56cb47d52",
+      "size": 7093,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/physical_warehouse_query.py": {
+      "sha256": "019ad86a8f728a939adf1f5560afc876a3b7333ef95c0f6fd8640de3c08672ce",
+      "size": 8083,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/policies.py": {
+      "sha256": "7becfa16c8b92a175701ff8e9aaf68dc9ed9cef9fd3dc1778fda737874e677ed",
+      "size": 856,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/policy.py": {
+      "sha256": "2b9bc02b73d524a485846067721338a15cd17a87225957fa788e3671a36f69ae",
+      "size": 10549,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/purchase_receipt_measurements.py": {
+      "sha256": "53c626b7440b4f66a17951c5fabb69afc76021d5f3ba4afb9879eccfe56b108c",
+      "size": 973,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/report_data.py": {
+      "sha256": "0b679d08ef8625acc1494cbb93bb9327d1b2b3280e35818bc9db62bc474a67fe",
+      "size": 41061,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/sales.py": {
+      "sha256": "e82ee40a63dae351be8bdce624d5514f3865f9c66fc5bf4eb13a58726f559560",
+      "size": 2486,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/sales_item_search.py": {
+      "sha256": "50e5ce9fbc5054fcff2b4dc3adb51975d48da5abd9cff97191c3d2fbfd853687",
+      "size": 6922,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/sales_order_progress.py": {
+      "sha256": "6610e2f15ce95441e1bf9ec1130d5cf4deb5ec91b3eb5bfc00d74e4e24782d9d",
+      "size": 5623,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/stock_entry.py": {
+      "sha256": "a97ab2fb368b6fd39e84a268d869b08d657c74d0a4ea20310a381c97f2c7a1b9",
+      "size": 1323,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/warehouse/visibility_settings.py": {
+      "sha256": "f467bf23906e949dcd8439a2c5753f9e00397abf6dbea5a4916cedcd64145f88",
+      "size": 2375,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/workspace_sidebar/smartprocess_logistics.json": {
+      "sha256": "2680bbd0c61e8ac61be53197f56fbe717c010c183d72ea6c011213d991260a11",
+      "size": 405,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/workspace_sidebar/انبار_و_خرید.json": {
+      "sha256": "858bf43c3d4ba633dfbf6e9b1293d09c9484a2a3cca651bea5491ac7dfa54d5b",
+      "size": 4567,
+      "binary": false,
+      "executable": false
+    },
+    "smartprocess_logistics/workspace_sidebar/سریال_لجستیک.json": {
+      "sha256": "fbe0ade3774f6e9b439ab55f24d5bfd75def079b73f10c0262ab393b4c11966e",
+      "size": 2446,
+      "binary": false,
+      "executable": false
+    }
+  }
+}
